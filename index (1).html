@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>APEXI — Plan GTM 90 Jours · Québec</title>
+<meta name="description" content="Stratégie Go-To-Market complète pour APEXI : courtage d'assurance auto et habitation au Québec. SEO, social, landing page, outreach et plan d'action 90 jours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,400&family=JetBrains+Mono:wght@400;500;700&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0e0e0c;
+  --paper:#f4efe6;
+  --paper-2:#ece5d6;
+  --rule:#1a1a18;
+  --accent:#ff4713;
+  --accent-2:#0b4f3f;
+  --muted:#6b6558;
+  --hi:#ffe45e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Inter Tight', sans-serif;
+  font-size:16px;
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(14,14,12,0.06) 1px, transparent 0);
+  background-size:24px 24px;
+  overflow-x:hidden;
+}
+
+/* ============ GRAIN ============ */
+body::before{
+  content:"";
+  position:fixed;inset:0;
+  pointer-events:none;z-index:100;
+  opacity:0.35;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.18 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+}
+
+/* ============ TYPE ============ */
+.serif{font-family:'Fraunces', serif;font-variation-settings:"opsz" 144;}
+.mono{font-family:'JetBrains Mono', monospace;}
+
+/* ============ NAV ============ */
+nav.top{
+  position:sticky;top:0;z-index:50;
+  background:var(--paper);
+  border-bottom:1px solid var(--rule);
+  padding:14px 32px;
+  display:flex;align-items:center;justify-content:space-between;
+  font-family:'JetBrains Mono', monospace;
+  font-size:12px;letter-spacing:0.08em;text-transform:uppercase;
+}
+nav.top .brand{font-weight:700;}
+nav.top .brand span{color:var(--accent);}
+nav.top ul{display:flex;gap:22px;list-style:none;}
+nav.top a{color:var(--ink);text-decoration:none;position:relative;padding:4px 0;}
+nav.top a:hover{color:var(--accent);}
+nav.top a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--accent);transition:width .25s ease;}
+nav.top a:hover::after{width:100%;}
+nav.top .pill{background:var(--ink);color:var(--paper);padding:6px 12px;border-radius:999px;}
+
+/* ============ HERO ============ */
+.hero{
+  padding:80px 32px 40px;
+  max-width:1400px;margin:0 auto;
+  position:relative;
+}
+.hero .meta{
+  display:flex;justify-content:space-between;align-items:flex-end;
+  font-family:'JetBrains Mono',monospace;
+  font-size:11px;letter-spacing:0.12em;text-transform:uppercase;
+  color:var(--muted);
+  border-bottom:1px solid var(--rule);
+  padding-bottom:12px;margin-bottom:40px;
+}
+.hero h1{
+  font-family:'Fraunces',serif;
+  font-weight:900;
+  font-size:clamp(60px, 14vw, 220px);
+  line-height:0.82;
+  letter-spacing:-0.04em;
+  color:var(--ink);
+  position:relative;
+}
+.hero h1 em{
+  font-style:italic;
+  font-weight:400;
+  color:var(--accent);
+}
+.hero .sub{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  margin-top:48px;
+  align-items:start;
+}
+.hero .sub .lead{
+  font-family:'Fraunces',serif;
+  font-size:clamp(20px, 2vw, 28px);
+  line-height:1.35;
+  font-weight:400;
+  max-width:520px;
+}
+.hero .sub .lead strong{
+  background:var(--hi);
+  padding:2px 6px;
+  font-weight:600;
+}
+.hero .sub .stats{
+  display:flex;flex-direction:column;gap:16px;
+  border-left:1px solid var(--rule);
+  padding-left:32px;
+}
+.stat{
+  display:flex;justify-content:space-between;align-items:baseline;
+  font-family:'JetBrains Mono',monospace;
+  font-size:12px;letter-spacing:0.08em;text-transform:uppercase;
+  border-bottom:1px dashed var(--rule);
+  padding-bottom:10px;
+}
+.stat b{
+  font-family:'Fraunces',serif;
+  font-size:36px;font-weight:800;
+  letter-spacing:-0.02em;color:var(--accent);
+}
+
+/* Gros "90" décoratif */
+.hero .ninety{
+  position:absolute;
+  right:32px;top:120px;
+  font-family:'Fraunces',serif;
+  font-size:clamp(200px, 30vw, 520px);
+  font-weight:900;
+  font-style:italic;
+  color:transparent;
+  -webkit-text-stroke:1px var(--ink);
+  opacity:0.12;
+  pointer-events:none;
+  line-height:1;
+  z-index:-1;
+}
+
+/* ============ SECTIONS ============ */
+section{
+  max-width:1400px;
+  margin:0 auto;
+  padding:80px 32px;
+  position:relative;
+}
+.section-label{
+  display:flex;align-items:center;gap:16px;
+  font-family:'JetBrains Mono',monospace;
+  font-size:11px;letter-spacing:0.18em;text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:24px;
+}
+.section-label::before{
+  content:"";width:40px;height:1px;background:var(--accent);
+}
+.section-title{
+  font-family:'Fraunces',serif;
+  font-size:clamp(40px, 6vw, 80px);
+  font-weight:800;
+  line-height:0.95;
+  letter-spacing:-0.03em;
+  margin-bottom:40px;
+  max-width:900px;
+}
+.section-title em{font-style:italic;font-weight:400;color:var(--accent);}
+
+/* ============ CONTEXTE ============ */
+.context-grid{
+  display:grid;
+  grid-template-columns:repeat(12,1fr);
+  gap:24px;
+}
+.card{
+  background:var(--paper-2);
+  border:1px solid var(--rule);
+  padding:28px;
+  position:relative;
+  transition:transform .3s ease, box-shadow .3s ease;
+}
+.card:hover{
+  transform:translate(-3px,-3px);
+  box-shadow:6px 6px 0 var(--ink);
+}
+.card .num{
+  position:absolute;top:16px;right:20px;
+  font-family:'JetBrains Mono',monospace;
+  font-size:11px;color:var(--muted);
+}
+.card h3{
+  font-family:'Fraunces',serif;
+  font-size:24px;font-weight:700;
+  margin-bottom:12px;letter-spacing:-0.01em;
+}
+.card p{font-size:14px;color:var(--ink);line-height:1.5;}
+.card ul{list-style:none;margin-top:8px;}
+.card ul li{
+  font-size:13px;padding:4px 0;
+  border-bottom:1px dotted rgba(0,0,0,0.15);
+  display:flex;justify-content:space-between;
+}
+.card ul li::before{content:"—";margin-right:8px;color:var(--accent);}
+
+.col-4{grid-column:span 4;}
+.col-6{grid-column:span 6;}
+.col-8{grid-column:span 8;}
+.col-12{grid-column:span 12;}
+@media(max-width:900px){
+  .col-4,.col-6,.col-8{grid-column:span 12;}
+}
+
+/* ============ SEGMENTS ============ */
+.segments{
+  display:grid;grid-template-columns:1fr 1fr;gap:0;
+  border:1px solid var(--rule);
+}
+.segment{
+  padding:40px;
+  position:relative;
+}
+.segment:first-child{border-right:1px solid var(--rule);}
+.segment .tag{
+  display:inline-block;
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;letter-spacing:0.2em;
+  padding:4px 10px;
+  background:var(--ink);color:var(--paper);
+  margin-bottom:16px;
+}
+.segment h3{
+  font-family:'Fraunces',serif;
+  font-size:42px;font-weight:800;
+  letter-spacing:-0.02em;margin-bottom:8px;
+}
+.segment .icon{
+  font-size:48px;margin-bottom:8px;
+}
+.segment ul{list-style:none;margin-top:20px;}
+.segment ul li{
+  padding:10px 0;
+  border-bottom:1px solid rgba(0,0,0,0.1);
+  font-size:15px;
+  display:flex;align-items:center;gap:12px;
+}
+.segment ul li::before{
+  content:"";width:6px;height:6px;background:var(--accent);border-radius:50%;
+  flex-shrink:0;
+}
+@media(max-width:900px){
+  .segments{grid-template-columns:1fr;}
+  .segment:first-child{border-right:none;border-bottom:1px solid var(--rule);}
+}
+
+/* ============ FUNNEL ============ */
+.funnel{
+  display:flex;flex-direction:column;gap:0;
+  border:1px solid var(--rule);
+  background:var(--paper-2);
+}
+.funnel-step{
+  display:grid;
+  grid-template-columns:80px 1fr 2fr;
+  gap:24px;align-items:center;
+  padding:24px 32px;
+  border-bottom:1px solid var(--rule);
+  transition:background .25s;
+}
+.funnel-step:last-child{border-bottom:none;}
+.funnel-step:hover{background:var(--paper);}
+.funnel-step .idx{
+  font-family:'Fraunces',serif;
+  font-size:56px;font-weight:900;font-style:italic;
+  color:var(--accent);line-height:1;
+}
+.funnel-step h4{
+  font-family:'Fraunces',serif;
+  font-size:22px;font-weight:700;
+  text-transform:uppercase;letter-spacing:0.02em;
+}
+.funnel-step p{font-size:14px;color:var(--ink);}
+.funnel-step .tags{
+  display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;
+}
+.funnel-step .tags span{
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;letter-spacing:0.1em;
+  padding:3px 8px;
+  border:1px solid var(--rule);
+  border-radius:99px;
+}
+@media(max-width:700px){
+  .funnel-step{grid-template-columns:60px 1fr;}
+  .funnel-step p, .funnel-step .tags{grid-column:span 2;}
+}
+
+/* ============ MESSAGING ============ */
+.messages{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+}
+.msg{
+  background:var(--paper-2);
+  border:1px solid var(--rule);
+  padding:24px;
+  position:relative;
+  min-height:180px;
+}
+.msg .channel{
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;letter-spacing:0.2em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:12px;
+}
+.msg blockquote{
+  font-family:'Fraunces',serif;
+  font-size:20px;font-weight:600;font-style:italic;
+  line-height:1.3;letter-spacing:-0.01em;
+}
+.msg blockquote::before{content:"« ";color:var(--accent);}
+.msg blockquote::after{content:" »";color:var(--accent);}
+.msg .note{
+  position:absolute;bottom:16px;left:24px;right:24px;
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;color:var(--muted);
+  padding-top:10px;border-top:1px dashed var(--rule);
+}
+@media(max-width:900px){.messages{grid-template-columns:1fr;}}
+
+/* ============ SEO ============ */
+.seo-wrap{
+  display:grid;grid-template-columns:1fr 1fr;gap:40px;
+}
+.seo-block h3{
+  font-family:'Fraunces',serif;
+  font-size:28px;font-weight:700;
+  margin-bottom:16px;
+}
+.keyword-list{list-style:none;}
+.keyword-list li{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:10px 0;
+  border-bottom:1px solid var(--rule);
+  font-family:'JetBrains Mono',monospace;
+  font-size:13px;
+}
+.keyword-list li .intent{
+  font-size:9px;letter-spacing:0.15em;
+  padding:3px 8px;border-radius:99px;
+}
+.intent-high{background:var(--accent);color:var(--paper);}
+.intent-med{background:var(--hi);color:var(--ink);}
+.intent-low{background:var(--paper-2);color:var(--muted);border:1px solid var(--rule);}
+
+.pseo-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:8px;
+  margin-top:16px;
+}
+.pseo-grid span{
+  font-family:'JetBrains Mono',monospace;
+  font-size:11px;
+  padding:8px;
+  background:var(--paper-2);
+  border:1px solid var(--rule);
+  text-align:center;
+}
+@media(max-width:900px){.seo-wrap{grid-template-columns:1fr;}}
+
+/* ============ TIMELINE 90J ============ */
+.timeline{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:0;
+  border:1px solid var(--rule);
+}
+.phase{
+  padding:32px 24px;
+  border-right:1px solid var(--rule);
+  position:relative;
+  min-height:500px;
+}
+.phase:last-child{border-right:none;}
+.phase-header{
+  display:flex;justify-content:space-between;align-items:baseline;
+  margin-bottom:20px;
+  padding-bottom:12px;
+  border-bottom:2px solid var(--ink);
+}
+.phase-header .week{
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;letter-spacing:0.2em;text-transform:uppercase;
+}
+.phase-header .dot{
+  width:12px;height:12px;border-radius:50%;
+}
+.phase.p1 .dot{background:#4ade80;}
+.phase.p2 .dot{background:var(--hi);}
+.phase.p3 .dot{background:#fb923c;}
+.phase.p4 .dot{background:var(--accent);}
+.phase h4{
+  font-family:'Fraunces',serif;
+  font-size:26px;font-weight:800;
+  letter-spacing:-0.02em;margin-bottom:16px;
+}
+.phase ul{list-style:none;}
+.phase ul li{
+  font-size:13px;padding:8px 0 8px 20px;position:relative;
+  border-bottom:1px dotted rgba(0,0,0,0.15);
+}
+.phase ul li::before{
+  content:"→";position:absolute;left:0;color:var(--accent);font-weight:bold;
+}
+@media(max-width:1000px){
+  .timeline{grid-template-columns:1fr 1fr;}
+  .phase:nth-child(2){border-right:none;}
+  .phase:nth-child(1),.phase:nth-child(2){border-bottom:1px solid var(--rule);}
+}
+@media(max-width:600px){
+  .timeline{grid-template-columns:1fr;}
+  .phase{border-right:none;border-bottom:1px solid var(--rule);}
+  .phase:last-child{border-bottom:none;}
+}
+
+/* ============ LANDING PAGE WIREFRAME ============ */
+.wireframe{
+  background:#fff;
+  border:1px solid var(--rule);
+  padding:0;overflow:hidden;
+  box-shadow:12px 12px 0 var(--ink);
+}
+.wf-nav{
+  padding:16px 24px;
+  display:flex;justify-content:space-between;align-items:center;
+  border-bottom:1px solid #ddd;
+  font-family:'JetBrains Mono',monospace;
+  font-size:12px;
+}
+.wf-nav .cta-sm{background:var(--accent);color:white;padding:6px 12px;border-radius:4px;}
+.wf-hero{
+  padding:60px 40px;
+  background:linear-gradient(135deg, var(--paper) 0%, var(--paper-2) 100%);
+  display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;
+}
+.wf-hero h2{
+  font-family:'Fraunces',serif;
+  font-size:48px;font-weight:900;line-height:0.95;
+  letter-spacing:-0.03em;color:var(--ink);
+}
+.wf-hero h2 span{color:var(--accent);font-style:italic;}
+.wf-hero p{margin-top:16px;font-size:16px;color:var(--muted);}
+.wf-hero .cta-row{display:flex;gap:12px;margin-top:24px;align-items:center;}
+.wf-hero .cta{
+  background:var(--ink);color:var(--paper);
+  padding:14px 24px;font-weight:600;
+  border:none;cursor:pointer;
+  font-family:inherit;font-size:15px;
+  transition:transform .2s;
+}
+.wf-hero .cta:hover{transform:translateY(-2px);background:var(--accent);}
+.wf-hero .trust{font-size:12px;color:var(--muted);}
+.wf-form{
+  background:white;border:1px solid var(--rule);
+  padding:24px;
+  box-shadow:6px 6px 0 var(--accent);
+}
+.wf-form h4{
+  font-family:'Fraunces',serif;font-size:20px;margin-bottom:16px;
+}
+.wf-form .field{margin-bottom:12px;}
+.wf-form label{display:block;font-size:11px;font-family:'JetBrains Mono',monospace;margin-bottom:4px;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);}
+.wf-form input,.wf-form select{
+  width:100%;padding:10px;border:1px solid var(--rule);
+  background:var(--paper);font-family:inherit;font-size:14px;
+}
+.wf-form button{
+  width:100%;padding:14px;
+  background:var(--accent);color:white;
+  border:none;font-weight:700;font-size:15px;
+  cursor:pointer;margin-top:8px;
+  transition:background .2s;
+}
+.wf-form button:hover{background:var(--ink);}
+.wf-strip{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  padding:24px;gap:16px;
+  background:var(--ink);color:var(--paper);
+}
+.wf-strip div{text-align:center;padding:8px;}
+.wf-strip b{font-family:'Fraunces',serif;font-size:24px;display:block;color:var(--accent);}
+.wf-strip span{font-size:11px;letter-spacing:0.1em;text-transform:uppercase;font-family:'JetBrains Mono',monospace;}
+@media(max-width:800px){
+  .wf-hero{grid-template-columns:1fr;padding:32px 20px;}
+  .wf-hero h2{font-size:32px;}
+  .wf-strip{grid-template-columns:1fr 1fr;}
+}
+
+/* ============ OUTREACH ============ */
+.outreach{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:24px;
+}
+.outreach-card{
+  background:var(--paper-2);
+  border:1px solid var(--rule);
+  padding:28px;position:relative;
+}
+.outreach-card .tag-top{
+  display:flex;justify-content:space-between;align-items:center;
+  margin-bottom:16px;
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;letter-spacing:0.2em;text-transform:uppercase;
+}
+.outreach-card .tag-top .type{background:var(--ink);color:var(--paper);padding:4px 10px;}
+.outreach-card .tag-top .len{color:var(--muted);}
+.outreach-card pre{
+  font-family:'JetBrains Mono',monospace;
+  font-size:13px;line-height:1.6;
+  white-space:pre-wrap;
+  background:#fff;
+  border:1px solid var(--rule);
+  padding:16px;
+  margin-top:12px;
+  border-left:3px solid var(--accent);
+}
+.outreach-card h4{
+  font-family:'Fraunces',serif;
+  font-size:22px;font-weight:700;
+}
+.copy-btn{
+  position:absolute;top:20px;right:20px;
+  background:var(--ink);color:var(--paper);
+  border:none;padding:6px 12px;
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;letter-spacing:0.1em;text-transform:uppercase;
+  cursor:pointer;
+  transition:background .2s;
+}
+.copy-btn:hover{background:var(--accent);}
+.copy-btn.copied{background:#4ade80;color:var(--ink);}
+@media(max-width:800px){.outreach{grid-template-columns:1fr;}}
+
+/* ============ KPI STRIP ============ */
+.kpi-strip{
+  background:var(--ink);color:var(--paper);
+  padding:60px 32px;
+  margin:80px 0 0;
+  position:relative;overflow:hidden;
+}
+.kpi-strip::before{
+  content:"APEXI · APEXI · APEXI · APEXI · APEXI · APEXI · APEXI · APEXI · APEXI · APEXI ·";
+  position:absolute;top:10px;left:0;right:0;
+  font-family:'Fraunces',serif;
+  font-weight:900;font-size:120px;
+  white-space:nowrap;opacity:0.04;
+  animation:slide 40s linear infinite;
+}
+@keyframes slide{
+  from{transform:translateX(0);}
+  to{transform:translateX(-50%);}
+}
+.kpi-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:32px;
+  max-width:1400px;margin:0 auto;position:relative;
+}
+.kpi{
+  border-left:1px solid rgba(255,255,255,0.15);
+  padding:0 24px;
+}
+.kpi b{
+  font-family:'Fraunces',serif;
+  font-size:56px;font-weight:900;
+  color:var(--accent);line-height:1;
+  letter-spacing:-0.03em;display:block;
+}
+.kpi span{
+  display:block;font-size:12px;
+  font-family:'JetBrains Mono',monospace;
+  letter-spacing:0.15em;text-transform:uppercase;
+  margin-top:8px;color:rgba(255,255,255,0.7);
+}
+@media(max-width:800px){.kpi-grid{grid-template-columns:1fr 1fr;gap:24px;}.kpi b{font-size:40px;}}
+
+/* ============ FOOTER ============ */
+footer{
+  padding:48px 32px;
+  border-top:1px solid var(--rule);
+  font-family:'JetBrains Mono',monospace;
+  font-size:12px;
+  display:flex;justify-content:space-between;align-items:center;
+  flex-wrap:wrap;gap:20px;
+  max-width:1400px;margin:0 auto;
+}
+footer .made{color:var(--muted);}
+footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent);}
+footer a:hover{color:var(--accent);}
+
+/* ============ PROGRESS BAR ============ */
+.progress-bar{
+  position:fixed;top:0;left:0;height:3px;
+  background:var(--accent);z-index:200;
+  width:0%;transition:width .1s;
+}
+
+/* ============ ANIMATIONS ============ */
+.reveal{
+  opacity:0;transform:translateY(30px);
+  transition:opacity .8s ease, transform .8s ease;
+}
+.reveal.visible{opacity:1;transform:translateY(0);}
+</style>
+</head>
+<body>
+
+<div class="progress-bar" id="progress"></div>
+
+<nav class="top">
+  <div class="brand">APEX<span>I</span> / GTM_PLAN.v1</div>
+  <ul>
+    <li><a href="#contexte">Contexte</a></li>
+    <li><a href="#funnel">Funnel</a></li>
+    <li><a href="#seo">SEO</a></li>
+    <li><a href="#landing">Landing</a></li>
+    <li><a href="#outreach">Outreach</a></li>
+    <li><a href="#plan">90 jours</a></li>
+  </ul>
+  <span class="pill">QC · 2026</span>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="meta">
+    <span>Dossier stratégique #001</span>
+    <span>Courtage · Auto · Habitation</span>
+    <span>Québec, Canada</span>
+    <span>Rév. 21.04.2026</span>
+  </div>
+
+  <h1>
+    Arrêter<br>
+    de <em>surpayer</em><br>
+    son assurance.
+  </h1>
+
+  <div class="ninety serif">90</div>
+
+  <div class="sub">
+    <p class="lead">
+      Plan go-to-market complet pour <strong>APEXI</strong> — une petite agence de courtage d'assurance indépendante, conçue pour transformer <em>l'inertie</em> du marché québécois en levier d'acquisition.
+    </p>
+    <div class="stats">
+      <div class="stat"><span>Fenêtre renouvellement</span><b>30-90j</b></div>
+      <div class="stat"><span>Pages SEO ciblées</span><b>100+</b></div>
+      <div class="stat"><span>Contenus social / sem.</span><b>3-5</b></div>
+      <div class="stat"><span>Budget équipe</span><b>&lt;5</b></div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ CONTEXTE ============ -->
+<section id="contexte">
+  <div class="section-label">01 — Lecture du marché</div>
+  <h2 class="section-title">Le marché québécois, <em>en bref</em>.</h2>
+
+  <div class="context-grid">
+    <div class="card col-6">
+      <span class="num">/01</span>
+      <h3>Marché dominé par l'inertie</h3>
+      <p>Intact, Desjardins et Beneva captent l'essentiel du volume. La majorité des consommateurs laissent leur police se renouveler automatiquement, sans comparer. <strong>Ce n'est pas un marché saturé — c'est un marché endormi.</strong></p>
+    </div>
+
+    <div class="card col-6">
+      <span class="num">/02</span>
+      <h3>Moments de bascule rares mais précieux</h3>
+      <ul>
+        <li>Achat de voiture <span>▲ haut</span></li>
+        <li>Achat ou refinancement maison <span>▲ haut</span></li>
+        <li>Hausse de prime annuelle <span>▲ très haut</span></li>
+        <li>Nouvel arrivant au Québec <span>● moyen</span></li>
+      </ul>
+    </div>
+
+    <div class="card col-4">
+      <span class="num">/03</span>
+      <h3>Sensibilité prix élevée</h3>
+      <p>Les Québécois comparent peu, mais <em>quand ils le font</em>, ils le font pour une seule raison : économiser. L'angle émotionnel échoue. L'angle économique convertit.</p>
+    </div>
+
+    <div class="card col-4">
+      <span class="num">/04</span>
+      <h3>Francophonie d'abord</h3>
+      <p>Stratégie 100% francophone en priorité. Ton chaleureux, local, jamais corporate. L'anglais vient en support, pas en co-leader.</p>
+    </div>
+
+    <div class="card col-4">
+      <span class="num">/05</span>
+      <h3>AMF : conformité obligatoire</h3>
+      <p>Toute publicité d'assurance au Québec passe par les règles de l'Autorité des marchés financiers. Messaging vérifié avant diffusion.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEGMENTS ============ -->
+<section>
+  <div class="section-label">02 — Segments prioritaires</div>
+  <h2 class="section-title">À qui on parle, <em>vraiment</em>.</h2>
+
+  <div class="segments">
+    <div class="segment">
+      <div class="icon">🚗</div>
+      <span class="tag">Priorité #1</span>
+      <h3>Auto</h3>
+      <p style="color:var(--muted);font-size:15px;">Volume élevé, cycle rapide, angle économie immédiat.</p>
+      <ul>
+        <li>Jeunes conducteurs 18–30 ans, primes &gt; 2000 $/an</li>
+        <li>Fenêtre de renouvellement 30–90 jours (à intercepter)</li>
+        <li>Nouveaux arrivants au Canada / Québec</li>
+        <li>Acheteurs récents de véhicule (signal : plaque neuve, dealer)</li>
+      </ul>
+    </div>
+
+    <div class="segment">
+      <div class="icon">🏠</div>
+      <span class="tag">Priorité #2</span>
+      <h3>Habitation</h3>
+      <p style="color:var(--muted);font-size:15px;">Ticket moyen plus haut, bundle naturel avec auto.</p>
+      <ul>
+        <li>Premiers acheteurs (primo-accédants, 30–40 ans)</li>
+        <li>Familles avec hypothèque en cours</li>
+        <li>Propriétaires qui découvrent une hausse de renouvellement</li>
+        <li>Bundle auto + habitation = taux de rétention maximal</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FUNNEL ============ -->
+<section id="funnel">
+  <div class="section-label">03 — Funnel complet</div>
+  <h2 class="section-title">De <em>l'inconnu</em> au client renouvelé.</h2>
+
+  <div class="funnel">
+    <div class="funnel-step">
+      <div class="idx">01</div>
+      <div>
+        <h4>Awareness</h4>
+        <p>Visibilité sur les moments de bascule.</p>
+      </div>
+      <div class="tags">
+        <span>SEO programmatique</span><span>TikTok</span><span>Reels IG</span><span>LinkedIn</span><span>Ads Meta</span>
+      </div>
+    </div>
+
+    <div class="funnel-step">
+      <div class="idx">02</div>
+      <div>
+        <h4>Lead capture</h4>
+        <p>Friction minimale : soumission en moins de 60 secondes.</p>
+      </div>
+      <div class="tags">
+        <span>Landing Carrd</span><span>Formulaire court</span><span>Chatbot FR</span><span>CTA savings</span>
+      </div>
+    </div>
+
+    <div class="funnel-step">
+      <div class="idx">03</div>
+      <div>
+        <h4>Qualification</h4>
+        <p>Type d'assurance, date de renouvellement, budget, ville.</p>
+      </div>
+      <div class="tags">
+        <span>Calendly</span><span>HubSpot</span><span>Zapier</span>
+      </div>
+    </div>
+
+    <div class="funnel-step">
+      <div class="idx">04</div>
+      <div>
+        <h4>Sales</h4>
+        <p>Soumission rapide + comparaison claire des assureurs.</p>
+      </div>
+      <div class="tags">
+        <span>Script 2 appels</span><span>Objection handling QC</span>
+      </div>
+    </div>
+
+    <div class="funnel-step">
+      <div class="idx">05</div>
+      <div>
+        <h4>Closing</h4>
+        <p>Follow-up automatisé, rappel no-show, proposition signée en ligne.</p>
+      </div>
+      <div class="tags">
+        <span>SMS</span><span>Email sequence</span><span>Signature électronique</span>
+      </div>
+    </div>
+
+    <div class="funnel-step">
+      <div class="idx">06</div>
+      <div>
+        <h4>Rétention</h4>
+        <p>Système de renouvellement 90/60/30 jours + bundle cross-sell.</p>
+      </div>
+      <div class="tags">
+        <span>Auto reminder</span><span>Cross-sell habitation</span><span>Referral program</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MESSAGING ============ -->
+<section>
+  <div class="section-label">04 — Messaging Québec</div>
+  <h2 class="section-title">Ton <em>chaleureux</em>, angle économique.</h2>
+
+  <div class="messages">
+    <div class="msg">
+      <div class="channel">Hook TikTok · 3s</div>
+      <blockquote>Si ta prime d'assurance a monté cette année, t'es pas tout seul. Pis y'a un moyen simple d'arrêter ça.</blockquote>
+      <div class="note">CTA : "Comment ?" en commentaire → DM funnel</div>
+    </div>
+
+    <div class="msg">
+      <div class="channel">Reel Instagram · 15s</div>
+      <blockquote>Trois affaires qui font grimper ton assurance auto au Québec — pis que personne te dit.</blockquote>
+      <div class="note">Format liste → swipe to CTA soumission</div>
+    </div>
+
+    <div class="msg">
+      <div class="channel">Post LinkedIn</div>
+      <blockquote>Votre prime a augmenté de 12 % cette année ? Ce n'est pas une hausse. C'est un signal.</blockquote>
+      <div class="note">B2B + propriétaires d'entreprise · post text long</div>
+    </div>
+
+    <div class="msg">
+      <div class="channel">SMS follow-up</div>
+      <blockquote>Salut {prénom} 👋 petite soumission rapide pour ton assurance auto — 15 min, zéro engagement. Ça te dit ?</blockquote>
+      <div class="note">Envoi J+1 après inscription · taux d'ouverture ~95%</div>
+    </div>
+
+    <div class="msg">
+      <div class="channel">Cold email · objet</div>
+      <blockquote>On sauve en moyenne 340 $ par client. Vérifions si ça marche pour vous.</blockquote>
+      <div class="note">Chiffre précis &gt; chiffre rond · objet testé</div>
+    </div>
+
+    <div class="msg">
+      <div class="channel">Ouverture téléphone</div>
+      <blockquote>Bonjour ! APEXI à l'appareil — j'te dérange 30 secondes, pas plus. T'es le bon contact pour l'assurance auto de la maison ?</blockquote>
+      <div class="note">Script discovery · phrase de permission</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEO ============ -->
+<section id="seo">
+  <div class="section-label">05 — Stratégie SEO</div>
+  <h2 class="section-title">De <em>0 à 100</em> pages indexées.</h2>
+
+  <div class="seo-wrap">
+    <div class="seo-block">
+      <h3>Keywords haute intention</h3>
+      <ul class="keyword-list">
+        <li>assurance auto Québec prix <span class="intent intent-high">high</span></li>
+        <li>soumission assurance auto rapide <span class="intent intent-high">high</span></li>
+        <li>assurance auto Montréal pas cher <span class="intent intent-high">high</span></li>
+        <li>renouvellement assurance auto <span class="intent intent-high">high</span></li>
+        <li>assurance habitation Québec <span class="intent intent-med">med</span></li>
+        <li>Intact vs Desjardins <span class="intent intent-med">med</span></li>
+        <li>courtier assurance indépendant Québec <span class="intent intent-med">med</span></li>
+        <li>prime assurance augmentation 2026 <span class="intent intent-low">info</span></li>
+      </ul>
+    </div>
+
+    <div class="seo-block">
+      <h3>SEO programmatique · pattern</h3>
+      <p style="font-size:14px;color:var(--muted);margin-bottom:12px;">Formule : <code class="mono" style="background:var(--paper-2);padding:3px 6px;">[produit] + [intention] + [ville]</code> → génération de 100+ pages locales.</p>
+      <div class="pseo-grid">
+        <span>auto · Montréal</span>
+        <span>auto · Laval</span>
+        <span>auto · Longueuil</span>
+        <span>auto · Québec</span>
+        <span>auto · Sherbrooke</span>
+        <span>auto · Gatineau</span>
+        <span>habitation · Montréal</span>
+        <span>habitation · Rive-Sud</span>
+        <span>habitation · Laval</span>
+        <span>soumission · Montréal</span>
+        <span>prix · Québec</span>
+        <span>renouvellement · QC</span>
+      </div>
+      <p style="margin-top:20px;font-size:13px;border-left:3px solid var(--accent);padding-left:14px;">
+        <strong>Chaque page</strong> = CTA soumission + formulaire court + chatbot + promesse économie chiffrée. Template unique, contenu variable.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LANDING PAGE ============ -->
+<section id="landing">
+  <div class="section-label">06 — Landing Page</div>
+  <h2 class="section-title">Une page. <em>Une action.</em> Une promesse.</h2>
+
+  <div class="wireframe">
+    <div class="wf-nav">
+      <strong>APEXI</strong>
+      <span style="color:var(--muted);">1-800-ASSURANCE · info@apexi.ca</span>
+      <span class="cta-sm">Soumission gratuite</span>
+    </div>
+
+    <div class="wf-hero">
+      <div>
+        <h2>Payez <span>moins cher</span> pour l'assurance que vous avez déjà.</h2>
+        <p>On compare les meilleurs assureurs du Québec en 15 minutes. Pas de baratin, pas de frais, pas d'engagement. Juste un prix plus bas — ou un honnête "vous êtes déjà bien couvert".</p>
+        <div class="cta-row">
+          <button class="cta">→ Obtenir ma soumission</button>
+          <span class="trust">✓ 100% indépendant · ✓ AMF-conforme</span>
+        </div>
+      </div>
+
+      <div class="wf-form">
+        <h4>Soumission en 60 secondes</h4>
+        <div class="field">
+          <label>Type d'assurance</label>
+          <select><option>Auto</option><option>Habitation</option><option>Auto + Habitation</option></select>
+        </div>
+        <div class="field">
+          <label>Ville</label>
+          <input type="text" placeholder="Montréal, Laval, Québec…" value="Montréal">
+        </div>
+        <div class="field">
+          <label>Renouvellement dans</label>
+          <select><option>Moins de 30 jours</option><option>30-60 jours</option><option>60-90 jours</option><option>Plus tard</option></select>
+        </div>
+        <div class="field">
+          <label>Courriel</label>
+          <input type="email" placeholder="vous@exemple.ca">
+        </div>
+        <button>Voir mes économies →</button>
+      </div>
+    </div>
+
+    <div class="wf-strip">
+      <div><b>15min</b><span>Durée soumission</span></div>
+      <div><b>340$</b><span>Économie moyenne</span></div>
+      <div><b>100%</b><span>Indépendant</span></div>
+      <div><b>0$</b><span>Frais courtier</span></div>
+    </div>
+  </div>
+
+  <p style="margin-top:24px;font-size:14px;color:var(--muted);text-align:center;font-style:italic;">
+    Aperçu fonctionnel · à reproduire sur Carrd avec intégration Calendly + HubSpot
+  </p>
+</section>
+
+<!-- ============ OUTREACH ============ -->
+<section id="outreach">
+  <div class="section-label">07 — Outreach prêt-à-envoyer</div>
+  <h2 class="section-title">Copier. <em>Coller.</em> Envoyer.</h2>
+
+  <div class="outreach">
+    <div class="outreach-card">
+      <div class="tag-top">
+        <span class="type">Cold email</span>
+        <span class="len">~80 mots</span>
+      </div>
+      <h4>Propriétaire avec hypothèque récente</h4>
+      <button class="copy-btn" data-copy="cold-email">Copier</button>
+<pre id="cold-email">Objet : Votre prime d'assurance, vite regardée
+
+Bonjour {prénom},
+
+Félicitations pour la maison à {ville}. J'ai une question rapide : avez-vous comparé votre assurance habitation depuis l'achat ?
+
+La plupart de nos clients sauvent entre 280 $ et 420 $ par année — juste en comparant. 15 minutes au téléphone, zéro engagement.
+
+Si ça vaut la peine, voici mon lien Calendly : [lien]
+
+Bonne journée,
+{nom} — APEXI</pre>
+    </div>
+
+    <div class="outreach-card">
+      <div class="tag-top">
+        <span class="type">LinkedIn DM</span>
+        <span class="len">~40 mots</span>
+      </div>
+      <h4>Propriétaire d'entreprise · assurance commerciale</h4>
+      <button class="copy-btn" data-copy="linkedin">Copier</button>
+<pre id="linkedin">Salut {prénom},
+
+Je vois que vous avez une entreprise à {ville}. On aide des PME québécoises à couper leurs primes d'assurance commerciale de 15-25 %.
+
+Est-ce que ça vaudrait 15 min de votre temps ?
+
+— {nom}, APEXI</pre>
+    </div>
+
+    <div class="outreach-card">
+      <div class="tag-top">
+        <span class="type">SMS follow-up</span>
+        <span class="len">~25 mots</span>
+      </div>
+      <h4>Relance J+2 après inscription sans booking</h4>
+      <button class="copy-btn" data-copy="sms">Copier</button>
+<pre id="sms">Salut {prénom} 👋 c'est {nom} d'APEXI — t'as rempli la soumission hier. J'ai 2 créneaux libres demain : 11h ou 14h ? Ça prend 15 min max.</pre>
+    </div>
+
+    <div class="outreach-card">
+      <div class="tag-top">
+        <span class="type">Script téléphone</span>
+        <span class="len">Appel discovery</span>
+      </div>
+      <h4>Ouverture + qualification en 90 secondes</h4>
+      <button class="copy-btn" data-copy="phone">Copier</button>
+<pre id="phone">OUVERTURE
+"Bonjour ! {nom} d'APEXI — j'te dérange 30 secondes, pas plus. T'es le bon contact pour l'assurance de la maison ?"
+
+QUALIFICATION
+"Parfait. Trois petites questions :
+ 1. Ton assurance renouvelle quand environ ?
+ 2. T'as auto, habitation, ou les deux ?
+ 3. Sais-tu combien tu paies par mois ?"
+
+PROPOSITION
+"Ok super. J'te propose un truc : je compare les 4-5 meilleurs assureurs au Québec pour ton profil, pis je te reviens avec un prix. 15 min de ton temps, zéro obligation. On met ça demain ?"</pre>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KPI STRIP ============ -->
+<div class="kpi-strip">
+  <div class="kpi-grid">
+    <div class="kpi"><b>90j</b><span>Délai premier ROI</span></div>
+    <div class="kpi"><b>100+</b><span>Pages SEO programmatiques</span></div>
+    <div class="kpi"><b>3-5</b><span>Contenus social / semaine</span></div>
+    <div class="kpi"><b>&lt;5</b><span>Personnes dans l'équipe</span></div>
+  </div>
+</div>
+
+<!-- ============ 90 JOURS ============ -->
+<section id="plan">
+  <div class="section-label">08 — Plan d'action 90 jours</div>
+  <h2 class="section-title">Semaine par semaine. <em>Sans improvisation.</em></h2>
+
+  <div class="timeline">
+    <div class="phase p1">
+      <div class="phase-header">
+        <span class="week">SEM. 1–2 · SETUP</span>
+        <span class="dot"></span>
+      </div>
+      <h4>Fondations</h4>
+      <ul>
+        <li>Choisir niche principale (auto + habitation combinés)</li>
+        <li>Définir l'offre hero : soumission rapide 15 min</li>
+        <li>Monter la landing page sur Carrd</li>
+        <li>Setup HubSpot (CRM gratuit) + pipeline lead → closing</li>
+        <li>Créer 10 contenus social de base</li>
+        <li>Lister 50 keywords SEO prioritaires</li>
+        <li>Valider conformité AMF du messaging</li>
+      </ul>
+    </div>
+
+    <div class="phase p2">
+      <div class="phase-header">
+        <span class="week">MOIS 1 · ACQUISITION</span>
+        <span class="dot"></span>
+      </div>
+      <h4>Lancement</h4>
+      <ul>
+        <li>Mise en ligne de la landing page</li>
+        <li>3–5 posts / semaine (TikTok + Reels + LinkedIn)</li>
+        <li>Lancement outreach cold (email + LinkedIn)</li>
+        <li>Publication de 10–20 pages SEO locales</li>
+        <li>Chatbot FR de qualification en ligne</li>
+        <li>Campagne Meta Ads limitée (budget test)</li>
+        <li>Premier tracking des leads entrants</li>
+      </ul>
+    </div>
+
+    <div class="phase p3">
+      <div class="phase-header">
+        <span class="week">MOIS 2 · OPTIMISATION</span>
+        <span class="dot"></span>
+      </div>
+      <h4>Accélération</h4>
+      <ul>
+        <li>Optimiser conversion landing (A/B test headline)</li>
+        <li>Automatiser follow-ups CRM (séquences email + SMS)</li>
+        <li>Doubler volume de contenu social</li>
+        <li>Ajouter 50+ pages SEO programmatiques</li>
+        <li>Tester partenariats (garages, concessionnaires, notaires)</li>
+        <li>Affiner scripts outreach selon taux de réponse</li>
+        <li>Premier audit de performance 30j</li>
+      </ul>
+    </div>
+
+    <div class="phase p4">
+      <div class="phase-header">
+        <span class="week">MOIS 3 · SCALING</span>
+        <span class="dot"></span>
+      </div>
+      <h4>Industrialisation</h4>
+      <ul>
+        <li>Content machine AI : 1 idée → 20 contenus</li>
+        <li>100+ pages SEO live et indexées</li>
+        <li>Système de renouvellement 90/60/30 jours</li>
+        <li>Lancement du programme de référencement client</li>
+        <li>Identification du canal #1 scalable</li>
+        <li>Automatisation complète du funnel AI-assisté</li>
+        <li>Décision go / no-go pour l'assurance vie (phase 4)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="made">APEXI · Plan GTM v1.0 · Québec · Avril 2026</span>
+  <span>Document stratégique — à itérer chaque 30 jours</span>
+  <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ Retour en haut</a>
+</footer>
+
+<script>
+// Progress bar
+const progress = document.getElementById('progress');
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const scrolled = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+  progress.style.width = scrolled + '%';
+});
+
+// Reveal on scroll
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('section, .hero').forEach(el => {
+  el.classList.add('reveal');
+  observer.observe(el);
+});
+
+// Copy buttons
+document.querySelectorAll('.copy-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const id = btn.dataset.copy;
+    const txt = document.getElementById(id).innerText;
+    navigator.clipboard.writeText(txt).then(() => {
+      const original = btn.textContent;
+      btn.textContent = '✓ Copié';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = original;
+        btn.classList.remove('copied');
+      }, 1600);
+    });
+  });
+});
+</script>
+
+</body>
+</html>
