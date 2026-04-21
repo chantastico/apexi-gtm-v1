@@ -614,6 +614,163 @@ footer a:hover{color:var(--accent);}
   transition:opacity .8s ease, transform .8s ease;
 }
 .reveal.visible{opacity:1;transform:translateY(0);}
+
+/* ============ AMF CONFORMITÉ ============ */
+.amf-banner{
+  background:var(--ink);color:var(--paper);
+  padding:32px 40px;
+  margin-bottom:40px;
+  border-left:8px solid var(--accent);
+  position:relative;
+}
+.amf-banner::before{
+  content:"⚠";
+  position:absolute;top:24px;right:32px;
+  font-size:60px;color:var(--accent);opacity:0.3;line-height:1;
+}
+.amf-banner h3{
+  font-family:'Fraunces',serif;
+  font-size:28px;font-weight:700;margin-bottom:10px;
+}
+.amf-banner p{font-size:15px;max-width:760px;line-height:1.6;}
+.amf-banner p strong{color:var(--accent);}
+
+.compliance-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:0;
+  border:1px solid var(--rule);
+  margin-bottom:40px;
+}
+.compliance-col{
+  padding:32px;
+  position:relative;
+}
+.compliance-col.ok{
+  background:#e8f5e9;
+  border-right:1px solid var(--rule);
+}
+.compliance-col.no{
+  background:#fef2f0;
+}
+.compliance-col h3{
+  font-family:'Fraunces',serif;
+  font-size:28px;font-weight:800;
+  margin-bottom:6px;letter-spacing:-0.02em;
+  display:flex;align-items:center;gap:12px;
+}
+.compliance-col h3 .badge{
+  font-family:'JetBrains Mono',monospace;
+  font-size:11px;letter-spacing:0.15em;
+  padding:4px 10px;
+  color:white;
+}
+.compliance-col.ok h3 .badge{background:#2e7d32;}
+.compliance-col.no h3 .badge{background:#c62828;}
+.compliance-col .subtitle{
+  font-size:13px;color:var(--muted);margin-bottom:20px;
+  font-style:italic;
+}
+.compliance-col ul{list-style:none;}
+.compliance-col ul li{
+  padding:12px 0 12px 28px;
+  position:relative;
+  border-bottom:1px solid rgba(0,0,0,0.08);
+  font-size:14px;line-height:1.5;
+}
+.compliance-col ul li:last-child{border-bottom:none;}
+.compliance-col.ok ul li::before{
+  content:"✓";
+  position:absolute;left:0;top:12px;
+  color:#2e7d32;font-weight:bold;font-size:18px;
+}
+.compliance-col.no ul li::before{
+  content:"✕";
+  position:absolute;left:0;top:12px;
+  color:#c62828;font-weight:bold;font-size:16px;
+}
+.compliance-col ul li strong{display:block;margin-bottom:4px;font-size:15px;}
+.compliance-col ul li em{font-size:12px;color:var(--muted);font-style:italic;display:block;margin-top:4px;}
+@media(max-width:900px){
+  .compliance-grid{grid-template-columns:1fr;}
+  .compliance-col.ok{border-right:none;border-bottom:1px solid var(--rule);}
+}
+
+.amf-pillars{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+  margin-top:32px;
+}
+.pillar{
+  background:var(--paper-2);
+  border:1px solid var(--rule);
+  padding:24px;
+}
+.pillar .num{
+  font-family:'Fraunces',serif;
+  font-size:48px;font-weight:900;font-style:italic;
+  color:var(--accent);line-height:1;margin-bottom:12px;
+}
+.pillar h4{
+  font-family:'Fraunces',serif;
+  font-size:18px;font-weight:700;margin-bottom:8px;
+}
+.pillar p{font-size:13px;line-height:1.5;}
+@media(max-width:800px){.amf-pillars{grid-template-columns:1fr;}}
+
+.amf-checklist{
+  background:var(--hi);
+  padding:32px;
+  border:1px solid var(--rule);
+  margin-top:32px;
+}
+.amf-checklist h3{
+  font-family:'Fraunces',serif;
+  font-size:26px;font-weight:800;margin-bottom:16px;letter-spacing:-0.02em;
+}
+.amf-checklist p.intro{font-size:14px;margin-bottom:16px;font-style:italic;}
+.amf-checklist ol{padding-left:0;list-style:none;counter-reset:c;}
+.amf-checklist ol li{
+  counter-increment:c;
+  padding:14px 0 14px 44px;
+  position:relative;
+  border-bottom:1px solid rgba(0,0,0,0.15);
+  font-size:14px;line-height:1.5;
+}
+.amf-checklist ol li:last-child{border-bottom:none;}
+.amf-checklist ol li::before{
+  content:counter(c);
+  position:absolute;left:0;top:10px;
+  width:30px;height:30px;
+  background:var(--ink);color:var(--hi);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'JetBrains Mono',monospace;
+  font-size:13px;font-weight:700;
+}
+.amf-checklist ol li strong{display:block;margin-bottom:4px;}
+
+.amf-mentions{
+  background:var(--paper-2);
+  border:1px dashed var(--rule);
+  padding:24px;
+  margin-top:24px;
+  font-family:'JetBrains Mono',monospace;
+  font-size:13px;
+  line-height:1.7;
+}
+.amf-mentions strong{display:block;margin-bottom:8px;color:var(--accent);letter-spacing:0.1em;font-size:11px;}
+
+.amf-disclaimer{
+  margin-top:32px;
+  padding:20px 24px;
+  border-left:4px solid var(--muted);
+  background:rgba(0,0,0,0.03);
+  font-size:13px;
+  font-style:italic;
+  color:var(--muted);
+  line-height:1.6;
+}
+.amf-disclaimer a{color:var(--accent);font-weight:600;}
 </style>
 </head>
 <body>
@@ -625,6 +782,7 @@ footer a:hover{color:var(--accent);}
   <ul>
     <li><a href="#contexte">Contexte</a></li>
     <li><a href="#funnel">Funnel</a></li>
+    <li><a href="#amf">Conformité AMF</a></li>
     <li><a href="#seo">SEO</a></li>
     <li><a href="#landing">Landing</a></li>
     <li><a href="#outreach">Outreach</a></li>
@@ -701,7 +859,7 @@ footer a:hover{color:var(--accent);}
     <div class="card col-4">
       <span class="num">/05</span>
       <h3>AMF : conformité obligatoire</h3>
-      <p>Toute publicité d'assurance au Québec passe par les règles de l'Autorité des marchés financiers. Messaging vérifié avant diffusion.</p>
+      <p>Toute communication d'APEXI — post, DM, cold email, ad — est une représentation officielle soumise aux règles de l'AMF. <a href="#amf" style="color:var(--accent);font-weight:600;border-bottom:1px solid var(--accent);text-decoration:none;">Voir le cadre complet ↓</a></p>
     </div>
   </div>
 </section>
@@ -814,9 +972,146 @@ footer a:hover{color:var(--accent);}
   </div>
 </section>
 
+<!-- ============ AMF CONFORMITÉ ============ -->
+<section id="amf">
+  <div class="section-label">04 — Conformité AMF · socle non négociable</div>
+  <h2 class="section-title">Ce qu'on peut dire. <em>Ce qu'on ne peut pas.</em></h2>
+
+  <div class="amf-banner">
+    <h3>Toute communication d'APEXI est une représentation officielle.</h3>
+    <p>Selon l'AMF, un représentant en assurance fait une représentation <strong>dès qu'il se présente dans le cadre de l'exercice de ses activités</strong> — ce qui s'applique autant au client actuel qu'au client potentiel. <strong>Un post Facebook, un reel, un commentaire, un DM, un cold email = une représentation officielle.</strong> Les mêmes règles qu'une publicité imprimée s'appliquent : l'information doit être <strong>véridique, objective, exacte, claire et non trompeuse.</strong></p>
+  </div>
+
+  <!-- Permis vs Interdit -->
+  <div class="compliance-grid">
+    <div class="compliance-col ok">
+      <h3>On peut <span class="badge">PERMIS</span></h3>
+      <p class="subtitle">Terrain éducatif & factuel — le plus sûr, le plus scalable.</p>
+      <ul>
+        <li>
+          <strong>Contenu éducatif</strong>
+          Comment fonctionne une prime, facteurs de prix, franchise vs garantie, comment lire sa police.
+        </li>
+        <li>
+          <strong>Mythes vs réalités (factuels)</strong>
+          "Mythe : rouler moins = payer moins. Réalité : le code postal pèse souvent plus que le kilométrage."
+        </li>
+        <li>
+          <strong>Scénarios anonymisés</strong>
+          "Un client type, 35 ans, Laval, minivan familiale…" — jamais de vrai nom, jamais de chiffre sorti d'un vrai dossier.
+        </li>
+        <li>
+          <strong>Contenu humain & local</strong>
+          Présenter l'équipe, le bureau, expliquer le rôle d'un courtier indépendant vs un agent captif.
+        </li>
+        <li>
+          <strong>Rôle du courtier & processus</strong>
+          "Comment se passe une soumission", "Qu'est-ce qu'une comparaison multi-assureurs".
+        </li>
+        <li>
+          <strong>Appels à l'action simples</strong>
+          "Pour une soumission, remplis le formulaire sur apexi.ca ou écris-nous en DM." ✓
+        </li>
+        <li>
+          <strong>Chiffres sourcés ou internes documentés</strong>
+          Toute statistique doit être sourcée. Une moyenne interne doit être calculée sur des données réelles et prouvables.
+        </li>
+      </ul>
+    </div>
+
+    <div class="compliance-col no">
+      <h3>On évite <span class="badge">INTERDIT</span></h3>
+      <p class="subtitle">Zones rouges — risque de sanction ou de perte de licence.</p>
+      <ul>
+        <li>
+          <strong>Promesses économiques non prouvées</strong>
+          "Économisez jusqu'à 40 %", "On sauve en moyenne 340 $" — pas de chiffre sans source vérifiable.
+        </li>
+        <li>
+          <strong>Garanties de résultat</strong>
+          "Garanti moins cher", "On te trouve toujours une meilleure prime", "100 % d'approbation".
+        </li>
+        <li>
+          <strong>Comparaisons nominatives avec concurrents</strong>
+          "Intact vs Desjardins : lequel est pire ?" → reformuler en contenu éducatif neutre.
+        </li>
+        <li>
+          <strong>Témoignages sans consentement écrit</strong>
+          Pas de capture d'un message client, pas de "Jean a sauvé X $" sans autorisation formelle documentée.
+        </li>
+        <li>
+          <strong>Conseils personnalisés en commentaire ou DM public</strong>
+          "Dans ton cas, prends X" = conseil sans analyse des besoins. Toujours rediriger vers un appel formel.
+        </li>
+        <li>
+          <strong>Langage d'urgence ou de peur exagérée</strong>
+          "Vous allez tout perdre si…" — frôle le trompeur et manipule la décision du consommateur.
+        </li>
+        <li>
+          <strong>Titre & certificat mal utilisés</strong>
+          Toujours se présenter avec le titre officiel et la discipline inscrite à l'AMF dans les communications transactionnelles.
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- 3 principes -->
+  <div class="section-label" style="margin-top:60px;">Le filtre à 3 questions avant chaque publication</div>
+
+  <div class="amf-pillars">
+    <div class="pillar">
+      <div class="num">01</div>
+      <h4>Factuel et vérifiable ?</h4>
+      <p>Si j'affirme un chiffre, j'ai la source ou c'est tiré d'un cas interne réel et documenté. Sinon, je reformule sans le chiffre.</p>
+    </div>
+    <div class="pillar">
+      <div class="num">02</div>
+      <h4>Éducatif avant promotionnel ?</h4>
+      <p>L'angle éducatif convertit mieux au Québec ET passe la barre AMF. Éduquer &gt; vendre fort. Le réflexe gagnant des deux côtés.</p>
+    </div>
+    <div class="pillar">
+      <div class="num">03</div>
+      <h4>Quelqu'un pourrait dire « c'est trompeur » ?</h4>
+      <p>Si le doute existe, on reformule ou on coupe. La fenêtre d'ambiguïté n'existe pas côté AMF — dans le doute, c'est non.</p>
+    </div>
+  </div>
+
+  <!-- Checklist hebdo -->
+  <div class="amf-checklist">
+    <h3>Checklist à cocher avant chaque post</h3>
+    <p class="intro">À appliquer pendant le workflow Sunday · 30 secondes par post.</p>
+    <ol>
+      <li><strong>Aucune promesse chiffrée non sourcée.</strong> Tout pourcentage, dollar, moyenne ou "jusqu'à X" doit s'appuyer sur une donnée vérifiable.</li>
+      <li><strong>Aucune garantie de résultat.</strong> "Moins cher", "meilleur prix", "économies assurées" → à bannir.</li>
+      <li><strong>Aucun concurrent nommé en comparaison négative.</strong> Intact, Desjardins, Beneva, Promutuel — pas en mode "eux c'est pire".</li>
+      <li><strong>Aucun témoignage sans consentement écrit archivé.</strong> Si un client témoigne, consentement signé à garder en dossier.</li>
+      <li><strong>Aucun conseil personnalisé en commentaire ou DM public.</strong> Toujours rediriger : "Pour une réponse adaptée à ton profil, écris-nous en privé / prends un rendez-vous."</li>
+      <li><strong>Le cabinet est identifiable.</strong> Page Facebook : nom légal, disciplines inscrites, coordonnées visibles dans la bio.</li>
+      <li><strong>Mention "Cabinet inscrit auprès de l'AMF" sur les posts transactionnels.</strong> Pas nécessaire sur chaque meme éducatif, mais obligatoire sur les CTA de conversion.</li>
+      <li><strong>Ton chaleureux, jamais alarmiste.</strong> La peur vend mal au Québec ET viole l'obligation de ne pas induire en erreur.</li>
+    </ol>
+  </div>
+
+  <!-- Mentions obligatoires -->
+  <div class="amf-mentions">
+    <strong>MENTIONS OBLIGATOIRES · BIO FACEBOOK & SITE</strong>
+    APEXI [Nom légal complet du cabinet tel qu'inscrit à l'AMF]<br>
+    Cabinet de services financiers inscrit auprès de l'Autorité des marchés financiers<br>
+    Disciplines : Assurance de dommages des particuliers [et/ou entreprises, selon inscription]<br>
+    Adresse : [adresse du cabinet]<br>
+    Téléphone : [numéro]<br>
+    N° d'inscription AMF : [numéro au registre AMF]
+  </div>
+
+  <!-- Sources & disclaimer -->
+  <div class="amf-disclaimer">
+    <strong>Note importante.</strong> Ce cadre est une vulgarisation stratégique, pas un avis juridique. Avant de lancer la machine de contenu à grande échelle, faire relire le calendrier éditorial et les templates réutilisables par la personne responsable de la conformité du cabinet ou par un consultant AMF. Documents de référence : <a href="https://lautorite.qc.ca/fileadmin/lautorite/professionnels/obligations/guide-representations-fr.pdf" target="_blank" rel="noopener">Guide sur les représentations (AMF)</a> · <a href="https://lautorite.qc.ca/professionnels/cabinets-societes-et-representants-autonomes/obligations-et-formalites-administratives/regles-de-representation-et-daffichage" target="_blank" rel="noopener">Règles de représentation et d'affichage (AMF)</a>.
+  </div>
+</section>
+
 <!-- ============ MESSAGING ============ -->
 <section>
-  <div class="section-label">04 — Messaging Québec</div>
+  <div class="section-label">05 — Messaging Québec</div>
   <h2 class="section-title">Ton <em>chaleureux</em>, angle économique.</h2>
 
   <div class="messages">
@@ -846,8 +1141,8 @@ footer a:hover{color:var(--accent);}
 
     <div class="msg">
       <div class="channel">Cold email · objet</div>
-      <blockquote>On sauve en moyenne 340 $ par client. Vérifions si ça marche pour vous.</blockquote>
-      <div class="note">Chiffre précis &gt; chiffre rond · objet testé</div>
+      <blockquote>Votre assurance renouvelle bientôt ? Comparons ensemble, sans engagement.</blockquote>
+      <div class="note">Angle ouvert, sans promesse chiffrée · conforme AMF</div>
     </div>
 
     <div class="msg">
@@ -860,7 +1155,7 @@ footer a:hover{color:var(--accent);}
 
 <!-- ============ SEO ============ -->
 <section id="seo">
-  <div class="section-label">05 — Stratégie SEO</div>
+  <div class="section-label">06 — Stratégie SEO</div>
   <h2 class="section-title">De <em>0 à 100</em> pages indexées.</h2>
 
   <div class="seo-wrap">
@@ -904,7 +1199,7 @@ footer a:hover{color:var(--accent);}
 
 <!-- ============ LANDING PAGE ============ -->
 <section id="landing">
-  <div class="section-label">06 — Landing Page</div>
+  <div class="section-label">07 — Landing Page</div>
   <h2 class="section-title">Une page. <em>Une action.</em> Une promesse.</h2>
 
   <div class="wireframe">
@@ -948,8 +1243,8 @@ footer a:hover{color:var(--accent);}
 
     <div class="wf-strip">
       <div><b>15min</b><span>Durée soumission</span></div>
-      <div><b>340$</b><span>Économie moyenne</span></div>
       <div><b>100%</b><span>Indépendant</span></div>
+      <div><b>AMF</b><span>Cabinet inscrit</span></div>
       <div><b>0$</b><span>Frais courtier</span></div>
     </div>
   </div>
@@ -961,7 +1256,7 @@ footer a:hover{color:var(--accent);}
 
 <!-- ============ OUTREACH ============ -->
 <section id="outreach">
-  <div class="section-label">07 — Outreach prêt-à-envoyer</div>
+  <div class="section-label">08 — Outreach prêt-à-envoyer</div>
   <h2 class="section-title">Copier. <em>Coller.</em> Envoyer.</h2>
 
   <div class="outreach">
@@ -972,18 +1267,19 @@ footer a:hover{color:var(--accent);}
       </div>
       <h4>Propriétaire avec hypothèque récente</h4>
       <button class="copy-btn" data-copy="cold-email">Copier</button>
-<pre id="cold-email">Objet : Votre prime d'assurance, vite regardée
+<pre id="cold-email">Objet : Votre assurance habitation, vite regardée
 
 Bonjour {prénom},
 
 Félicitations pour la maison à {ville}. J'ai une question rapide : avez-vous comparé votre assurance habitation depuis l'achat ?
 
-La plupart de nos clients sauvent entre 280 $ et 420 $ par année — juste en comparant. 15 minutes au téléphone, zéro engagement.
+En tant que courtier indépendant, on compare plusieurs assureurs pour voir si votre police actuelle correspond bien à votre profil. 15 minutes au téléphone, sans engagement.
 
-Si ça vaut la peine, voici mon lien Calendly : [lien]
+Si ça vous intéresse, voici mon lien Calendly : [lien]
 
 Bonne journée,
-{nom} — APEXI</pre>
+{nom} — Représentant en assurance de dommages
+APEXI · Cabinet inscrit auprès de l'AMF</pre>
     </div>
 
     <div class="outreach-card">
@@ -995,11 +1291,12 @@ Bonne journée,
       <button class="copy-btn" data-copy="linkedin">Copier</button>
 <pre id="linkedin">Salut {prénom},
 
-Je vois que vous avez une entreprise à {ville}. On aide des PME québécoises à couper leurs primes d'assurance commerciale de 15-25 %.
+Je vois que vous avez une entreprise à {ville}. On aide des PME québécoises à revoir leur couverture d'assurance commerciale pour s'assurer qu'elle correspond bien à leurs besoins actuels — parfois on trouve des économies, parfois on confirme que c'est bien ajusté.
 
 Est-ce que ça vaudrait 15 min de votre temps ?
 
-— {nom}, APEXI</pre>
+— {nom}, Représentant en assurance de dommages
+APEXI · Cabinet inscrit AMF</pre>
     </div>
 
     <div class="outreach-card">
@@ -1046,7 +1343,7 @@ PROPOSITION
 
 <!-- ============ 90 JOURS ============ -->
 <section id="plan">
-  <div class="section-label">08 — Plan d'action 90 jours</div>
+  <div class="section-label">09 — Plan d'action 90 jours</div>
   <h2 class="section-title">Semaine par semaine. <em>Sans improvisation.</em></h2>
 
   <div class="timeline">
@@ -1063,7 +1360,8 @@ PROPOSITION
         <li>Setup HubSpot (CRM gratuit) + pipeline lead → closing</li>
         <li>Créer 10 contenus social de base</li>
         <li>Lister 50 keywords SEO prioritaires</li>
-        <li>Valider conformité AMF du messaging</li>
+        <li><strong>Valider conformité AMF du messaging</strong> (landing, ads, templates)</li>
+        <li><strong>Désigner un responsable conformité interne</strong> (révision avant publication)</li>
       </ul>
     </div>
 
@@ -1098,6 +1396,7 @@ PROPOSITION
         <li>Tester partenariats (garages, concessionnaires, notaires)</li>
         <li>Affiner scripts outreach selon taux de réponse</li>
         <li>Premier audit de performance 30j</li>
+        <li><strong>1ère révision AMF des templates en usage</strong> (checkpoint mensuel)</li>
       </ul>
     </div>
 
